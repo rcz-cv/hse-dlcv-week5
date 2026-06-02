@@ -1,0 +1,9 @@
+.venv/
+semantic_segmentation/
+semantic_segmentation.zip
+/instance/
+/instance.zip
+/model_d3plus_resnet18.pth
+/model_unet_resnet18.pth
+/models/model_final_f10217.pkl
+/output/metrics.json
